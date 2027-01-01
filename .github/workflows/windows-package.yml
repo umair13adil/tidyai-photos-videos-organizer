@@ -42,7 +42,7 @@ jobs:
         run: ./scripts/certify-msix.ps1
       - name: Collect the installer
         run: Copy-Item src-tauri/target/release/bundle/nsis/*.exe out/
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: TidyAI-windows-x64
